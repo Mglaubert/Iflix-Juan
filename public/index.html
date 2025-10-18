@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IFLIX - Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" href="Imagens/logomarca.png">
+</head>
+
+<body>
+
+  <div class="conteudo">
+    <div class="ladoesquerdo"></div>
+
+    <div class="ladodireito">
+      <main>
+        <div class="container">
+
+          <div class="botaoform">
+            <div class="botaocor"></div>
+            <button id="botaologin" style="color: white;"><strong>Login</strong></button>
+            <button id="botaocadastre" style="color: white;"><strong>Cadastre-se</strong></button>
+          </div>
+
+          <!-- Formulário de Login -->
+          <form id="login" onsubmit="loginusu(); return false;">
+            <input type="text" placeholder="Matrícula" id="bm" required>
+            <input type="password" placeholder="Senha" id="bs_login" required>
+            <div class="senha">
+              <input type="checkbox" onclick="bs_login.type = this.checked ? 'text' : 'password'">
+              <legend>Mostrar senha</legend>
+            </div>
+            <input type="submit" value="Entrar">
+          </form>
+
+          <!-- Formulário de Cadastro -->
+          <form id="cadastrar">
+            <input type="text" placeholder="Digite sua matrícula" id="matricula_cad" required>
+            <input type="text" placeholder="Digite seu nome" id="nome_cad" required>
+            <input type="password" placeholder="Senha" id="bs_cad" required>
+            <div class="senha">
+              <input type="checkbox" onclick="bs_cad.type = this.checked ? 'text' : 'password'">
+              <legend>Mostrar senha</legend>
+            </div>
+            <input id="cadast" type="submit" value="Cadastrar-se">
+          </form>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <footer>
+    <a href="gerente.html">Login para Administradores</a>
+    <p id="conheca">Conheça o projeto IFLIX: <a href="conheca.html">Sobre Nós</a></p>
+    <p class="pfooter">&copy; Todos os direitos reservados</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
