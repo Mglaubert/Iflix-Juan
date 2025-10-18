@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IFLIX - Login</title>
+  <link rel="stylesheet" href="/frontend/css/index.css">
+</head>
+
+<body>
+
+  <div class="conteudo">
+    <div class="ladoesquerdo"></div>
+
+    
+    <div class="ladodireito">
+      <main>
+        <div class="container">
+          <div class="botaoform">
+            <div class="botaocor"></div>
+            <button id="botaologin" style="color: white;"><strong>Login</strong></button>
+            <button id="botaocadastre" style="color: white;"><strong>Cadastre-se</strong></button>
+          </div>
+
+          <form id="login" onsubmit="loginusu(); return false;">
+            <input type="text" placeholder="Matrícula" id="bm">
+            <input type="password" placeholder="Senha" id="bs" required>
+            <div id="senha">
+            <input type="checkbox" onclick="bs.type = this.checked ? 'text' : 'password'">
+            <legend>Mostrar senha</legend>
+            </div>
+            <input type="submit" value="Entrar">
+          </form>
+
+          <form id="cadastrar">
+            <input type="text" id="bmi" placeholder="Digite sua matrícula" required>
+            <input type="text" id="bni" placeholder="Digite seu nome">
+            <input type="password" placeholder="Senha" id="bsi" required>
+            <div id="senha">
+            <input type="checkbox" onclick="bs.type = this.checked ? 'text' : 'password'">
+            <legend>Mostrar senha</legend>
+            </div>
+            <input id="cadast" type="submit" value="Cadastrar-se">
+
+          </form>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+
+  <footer>
+    <a href="./logingerente.html">Login para Administradores</a>
+    <p id="conheca">Conheça o projeto IFLIX: <a href="conheca.html">Sobre Nós</a></p>
+    <p class="pfooter">&copy; Todos os direitos reservados</p>
+  </footer>
+
+  <script src="scripts/index.js"> </script>
+
+</body>
+
+</html>
