@@ -1,0 +1,101 @@
+<!--Discente: Ruan Victor da Silva Macedo-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>IFLIX - Admin</title>
+    <link rel="stylesheet" href="/frontend/css/gerente.css">
+</head>
+
+<body>
+
+    <aside class="lateral">
+        <div class="logo">IFLIX</div>
+
+        <div class="perfil">
+            <img src="/frontend/Imagens/adm.png" alt="Foto">
+            <span>Administrador</span>
+        </div>
+
+        <div class="busca">
+            <input type="text" placeholder="Buscar menu">
+        </div>
+        <!--add o período q o individuo está-->
+        <!--onclick="window.location.href= 'gerente.html';" ou onclick="location.reload();" ainda pensando qual usar...-->
+        <nav class="menu">
+            <ul>
+                <li onclick="window.location.href= 'gerente.html';">🏠 Início</li>
+                <details>
+                    <summary>📄 Obras</summary>
+                    <li>🎥 Filmes</li>
+                    <li>🎬 Séries</li>
+                    <li>📚 Livros</li>
+                </details>
+                <li onclick="window.location.href='usuarios.html';">🎓 Usuários</li>
+                <li>🔍 Repertórios</li>
+                <li style="color: red" onclick="window.location.href='index.html';">🚪 Sair</li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="conteudo">
+        <div class="linha">
+            <section class="secao">
+                <h2>Avisos</h2>
+                <div class="bloco azul">
+                    <p>Usuários já aparecem na lista, mas só funciona add no sql</p>
+                </div>
+            </section>
+
+            <section class="secao">
+                <div class="cartao notificar">
+                    <h3>Notificações de Síndromes Gripais e COVID-19</h3>
+                    <div class="botoes">
+                        <button class="verde">+ Notificar</button>
+                        <button class="cinza">Monitoramento</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="linha">
+            <section class="secao">
+                <h2>Minhas pendências</h2>
+                <div class="bloco vermelho">
+                    <p><strong>50 Mensagens </strong>não lidas </p>
+                </div>
+            </section>
+        </div>
+
+        <div class="linha">
+            <section class="secao ensino">
+                <div class="cartao">
+                    <h3>Ensino</h3>
+                    <div class="botoes">
+                        <button>👤 Meus Dados</button>
+                        <button>📅 Agenda de Avaliações</button>
+                        <button>📍 Locais e Horários de Aula</button>
+                        <button>📄 Meus Requerimentos</button>
+                        <button>🔎 Minhas disciplinas</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="secao servico">
+                <div class="cartao">
+                    <h3>Serviços Microsoft</h3>
+                    <div class="botoes">
+                        <button>E-mail Institucional</button>
+                        <button>Microsoft Azure</button>
+                        <button>Portal Office 365</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="/frontend/scripts/script.js"></script>
+</body>
+
+</html>
